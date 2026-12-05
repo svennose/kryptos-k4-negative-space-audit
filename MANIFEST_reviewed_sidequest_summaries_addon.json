@@ -1,0 +1,13 @@
+{
+  "addon": "reviewed_sidequest_summaries",
+  "created_utc": "2026-12-05T00:00:00Z",
+  "files": [
+    "SIDEQUESTS.md",
+    "data/sidequest_summaries_v59_20_3_reviewed.json",
+    "MANIFEST_reviewed_sidequest_summaries_addon.json",
+    "SHA256SUMS_reviewed_sidequest_summaries_addon.txt"
+  ],
+  "new_experiments_run": false,
+  "pipeline_status": "LOCKED",
+  "E856": "BLOCKED"
+}
