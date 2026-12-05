@@ -6,7 +6,7 @@ This repository does **not** claim a solution to K4.
 
 Its purpose is to collect and publish structured notes on:
 
-- model families that appear tested, constrained, or excluded within explicit scopes,
+- candidate model families and historical audit leads pending scope-by-scope verification,
 - model classes that remain open,
 - guardrails against false positives,
 - source/provenance tracking for community claims,
@@ -56,7 +56,7 @@ A negative result is only meaningful within its explicit model scope.
 
 ## Public sidequest summaries
 
-A compact reviewed public summary of the current sidequest set is available in:
+The following automatically generated sidequest index and dataset are preliminary. Most entries are generic placeholders, and their status labels have not been checked individually against the underlying experiments. The 105 records include duplicate numeric IDs; they do not represent 105 independently reviewed sidequests:
 
 - [`SIDEQUESTS.md`](SIDEQUESTS.md)
 - [`data/sidequest_summaries_v59_20_3_reviewed.json`](data/sidequest_summaries_v59_20_3_reviewed.json)
