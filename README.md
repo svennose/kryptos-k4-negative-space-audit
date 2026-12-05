@@ -12,6 +12,14 @@ Its purpose is to collect and publish structured notes on:
 - source/provenance tracking for community claims,
 - reproducibility-oriented helper code.
 
+## Use of AI assistance
+
+I use AI assistance as a drafting, structuring, coding, and audit-support tool.
+
+The research direction, hypothesis selection, sidequest design, source selection, and final editorial decisions are mine. In particular, the sidequests and investigative directions documented here come from my own K4 research process, not from autonomous AI discovery.
+
+AI-generated or AI-assisted material should not be treated as authoritative by itself. Claims, summaries, code, and source notes require human review, explicit provenance, and reproducibility checks before they are treated as audit-relevant.
+
 ## Current status
 
 - Target: Kryptos K4
