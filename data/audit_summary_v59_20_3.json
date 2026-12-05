@@ -1,0 +1,39 @@
+{
+  "project": "k4-negative-space-audit",
+  "target": "Kryptos K4",
+  "status": "ACTIVE_UNSOLVED",
+  "claim_level": "NO_SOLUTION_CLAIM",
+  "pipeline_status": "LOCKED",
+  "ready_to_run_experiments": [],
+  "next_experiment_id": "E856",
+  "next_experiment_status": "BLOCKED",
+  "cribs": [
+    {
+      "index": 21,
+      "text": "EASTNORTHEAST",
+      "indexing": "zero_based"
+    },
+    {
+      "index": 63,
+      "text": "BERLINCLOCK",
+      "indexing": "zero_based"
+    }
+  ],
+  "open_model_classes": [
+    "irregular_transpositions",
+    "non_letter_for_letter_masking",
+    "two_non_periodic_layers",
+    "named_running_keys",
+    "larger_hill_ciphers",
+    "per_letter_weltzeituhr_lookup_keys"
+  ],
+  "source_policy": {
+    "minimum_fields": [
+      "source",
+      "url_or_path",
+      "access_date",
+      "author_or_not_verified",
+      "evidence_status"
+    ]
+  }
+}

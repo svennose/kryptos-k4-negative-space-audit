@@ -1,0 +1,20 @@
+{
+  "repo_name": "k4-negative-space-audit",
+  "created_utc": "2026-12-05T00:00:00Z",
+  "new_experiments_run": false,
+  "pipeline_status": "LOCKED",
+  "files": [
+    "COMMUNITY_REPOS.md",
+    "GUARDRAILS.md",
+    "K4_CODING_GUARDRAILS_v59_20_3_LOCKED.txt",
+    "LICENSE",
+    "NEGATIVE_SPACE.md",
+    "OPEN_CLASSES.md",
+    "README.md",
+    "STATUS.md",
+    "data/audit_summary_v59_20_3.json",
+    "data/status_vocabulary.json",
+    "tools/k4_core_harness_v59_20_3_locked.py",
+    "tools/k4_reading_geometries_v59_20_3_locked.py"
+  ]
+}

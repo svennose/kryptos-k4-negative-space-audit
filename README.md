@@ -1,0 +1,58 @@
+# K4 Negative-Space Audit
+
+Independent audit-oriented notes on Kryptos K4.
+
+This repository does **not** claim a solution to K4.
+
+Its purpose is to collect and publish structured notes on:
+
+- model families that appear tested, constrained, or excluded within explicit scopes,
+- model classes that remain open,
+- guardrails against false positives,
+- source/provenance tracking for community claims,
+- reproducibility-oriented helper code.
+
+## Current status
+
+- Target: Kryptos K4
+- Status: `ACTIVE_UNSOLVED`
+- Claim level: `NO_SOLUTION_CLAIM`
+- Pipeline status: `LOCKED`
+- Ready-to-run experiments: `[]`
+- Next experiment slot: `E856`
+- E856 status: `BLOCKED`
+
+## Known crib sanity checks
+
+The following known K4 crib positions are used only as sanity checks unless a specific experiment says otherwise:
+
+- index 21: `EASTNORTHEAST`
+- index 63: `BERLINCLOCK`
+
+Indexing convention: zero-based unless otherwise stated.
+
+## Evidence style
+
+This repository distinguishes between:
+
+- `EXCLUDED`
+- `NOT_EXCLUDED`
+- `OPEN`
+- `STATISTICAL`
+- `SAMPLED_NULL`
+- `DOCUMENTARY_ONLY`
+- `CODE_NOT_AUDITED`
+- `PREREGISTERED_NOT_RUN`
+
+A negative result is only meaningful within its explicit model scope.
+
+## Community links
+
+This repository tracks related community repositories and documents in [`COMMUNITY_REPOS.md`](COMMUNITY_REPOS.md).
+
+Mention or inclusion does not imply endorsement, authorship verification, or code audit.
+
+## Important disclaimer
+
+K4 remains unsolved.  
+Nothing in this repository should be read as a confirmed plaintext, key, or solution path.

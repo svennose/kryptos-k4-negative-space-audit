@@ -1,0 +1,79 @@
+K4 CODING GUARDRAILS v59.20.3 LOCKED
+Generated: 2026-12-05
+Derived from: NEO_CODING_GUARDRAILS_v2.1.txt
+Current alignment: v59.20.2 audit-cleaned / v59.20.3 enriched tooling
+
+ABSOLUTE PIPELINE STATUS
+- K4 remains ACTIVE_UNSOLVED.
+- Pipeline status: LOCKED.
+- ready_to_run_experiments: []
+- next_experiment_id: E856
+- next_experiment_status: BLOCKED
+- No new K4 experiment, search, scoring sweep, candidate-ranking run, or state-mutating result export may be performed without explicit user approval.
+- Option A is preregistered only, not run: rest characters JCDIGKUHUAUEKCAR.
+- Option B / SQ85 is DEFERRED until a strictly falsifiable 24/26 Moiré/gear model exists.
+
+ALLOWED WITHOUT NEW APPROVAL
+- Reading, validating, refactoring, and packaging helper code.
+- Structural self-tests that do not search K4 solution space.
+- Syntax checks, import checks, bijective permutation checks, checksum checks.
+- Documentation updates and source-provenance notes.
+
+NOT ALLOWED WITHOUT EXPLICIT APPROVAL
+- Running E856 or any replacement experiment.
+- Trying new keys, new transpositions, new crib searches, new score sweeps, or new candidate pipelines.
+- Treating library diagnostics as cryptanalytic evidence.
+- Writing external claims into state files without at least a clear source citation.
+
+CORE K4 CONSTANTS
+- K4 ciphertext length must be exactly 97.
+- Fixed cribs remain:
+  - index 21: EASTNORTHEAST
+  - index 63: BERLINCLOCK
+- Any plaintext/candidate logic must preserve exact indexing and report whether indices are zero-based.
+
+CODING REQUIREMENTS FOR FUTURE APPROVED EXPERIMENTS
+1. Every transform must be bijective unless the experiment explicitly tests a non-bijective model and documents that fact.
+2. Modular inverses and roundtrip tests are mandatory for affine/Hill/permutation-style operations.
+3. Every reading geometry must be a permutation of 0..96 when applied to K4 as a 97-character text.
+4. Use negative controls where relevant: shifted cribs, randomized ciphertext, randomized keys, or shuffled labels.
+5. Report NO_THRESHOLD_HIT when thresholds are not met.
+6. Do not overclaim from partial crib hits or weak n-gram scores.
+7. Keep degrees of freedom low and explicitly counted.
+8. Separate documentary evidence from computational evidence.
+9. Save machine-readable JSON outputs with manifest and SHA256 checksums.
+10. Include source metadata for external repositories/papers/documents.
+
+SOURCE CITATION MINIMUM
+For any external source used in notes, state, or package files, include at minimum:
+- source/repository/document name,
+- URL or document path when available,
+- access date,
+- author or "not verified" when unclear,
+- evidence status, e.g. DOCUMENTARY_ONLY, CODE_NOT_AUDITED, independently_verified.
+
+PREFERRED SOURCE FIELDS
+- source
+- repository_or_document
+- url
+- author_or_not_verified
+- document_path
+- raw_url
+- access_date
+- commit_sha_or_not_pinned
+- evidence_status
+- note that repo owner is not automatically document author
+
+STATUS VOCABULARY
+- EXCLUDED: falsified in the specified model space.
+- NOT_EXCLUDED: not falsified; not proof of solution.
+- OPEN: insufficient evidence either way.
+- BLOCKED: cannot proceed without approval or missing specification.
+- DEFERRED: postponed until prerequisites are met.
+- DOCUMENTARY_ONLY: source/document reviewed, no code/experiment audit.
+- CODE_NOT_AUDITED: repository code not technically audited.
+- PREREGISTERED_NOT_RUN: planned and documented, but not executed.
+- CLOSED_AUDITED_NO_REDUNDANT_COMPUTE: closed; no redundant recomputation needed.
+
+LEGACY NOTES FROM v2.1
+The older guardrails emphasized exact 97-character synthetic tests, crib checks at indices 21 and 63, dynamic master-state loading, full keyword catalogs, safe quadgram handling, bijective cipher operations, NumPy/vectorized searches, negative controls, exact crib/roundtrip acceptance, and NO_THRESHOLD_HIT discipline. These principles remain useful, but dynamic state loading and runnable-code-only output are no longer mandatory defaults under the locked v59.20.3 workflow.

@@ -1,0 +1,10 @@
+{
+  "EXCLUDED": "falsified within explicit model scope",
+  "NOT_EXCLUDED": "not falsified; not solution evidence",
+  "OPEN": "insufficient evidence",
+  "STATISTICAL": "statistical anomaly without direct plaintext proof",
+  "SAMPLED_NULL": "sampled negative result, not exhaustive exclusion",
+  "DOCUMENTARY_ONLY": "source reviewed, no computational audit",
+  "CODE_NOT_AUDITED": "code not technically audited",
+  "PREREGISTERED_NOT_RUN": "planned/documented, not executed"
+}
