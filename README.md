@@ -54,6 +54,13 @@ This repository distinguishes between:
 
 A negative result is only meaningful within its explicit model scope.
 
+## Public sidequest summaries
+
+A compact reviewed public summary of the current sidequest set is available in:
+
+- [`SIDEQUESTS.md`](SIDEQUESTS.md)
+- [`data/sidequest_summaries_v59_20_3_reviewed.json`](data/sidequest_summaries_v59_20_3_reviewed.json)
+
 ## Community links
 
 This repository tracks related community repositories and documents in [`COMMUNITY_REPOS.md`](COMMUNITY_REPOS.md).
