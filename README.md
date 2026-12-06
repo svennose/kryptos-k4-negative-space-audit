@@ -71,3 +71,16 @@ Mention or inclusion does not imply endorsement, authorship verification, or cod
 
 K4 remains unsolved.  
 Nothing in this repository should be read as a confirmed plaintext, key, or solution path.
+
+
+## E863–E868A audit record
+
+This repository still makes no K4 solution claim. The additional artifacts record bounded negatives, weak exploratory enrichments, and a method demonstration.
+
+- E863: W49/Half-Autokey bounded negative within tested scope.
+- E864: low-degree fractionated-grid-key result 8/24 versus null maximum 7/24; no promotion.
+- E866: tested digraphic reciprocal tableau family bounded negative.
+- E867: fixed-pivot zipper variants negative.
+- E868A: 81-core/16-indicator suffix-key test 6/24 versus null maximum 5/24; no readable plaintext.
+
+All results are scope-limited. `ACTIVE_UNSOLVED`, `NO_SOLUTION_CLAIM`, and `ready_to_run_experiments: []` remain in force.

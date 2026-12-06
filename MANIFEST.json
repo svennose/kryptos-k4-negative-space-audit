@@ -1,8 +1,20 @@
 {
-  "repo_name": "k4-negative-space-audit",
+  "audit_update_E863_E868A": {
+    "claim_level": "NO_SOLUTION_CLAIM",
+    "files": [
+      "docs/E863_E868A_audit_record.md",
+      "bundles/k4_e864_e866_rechecked_bundle.zip",
+      "results/E867_fixed_pivot_zipper_inner7.json",
+      "results/E867_fixed_pivot_zipper_test.json",
+      "results/E868A_81core_16indicator_suffix_key.jsonl",
+      "results/e863_bounded_real_only.jsonl",
+      "results/e863_bounded_with_shuffles.jsonl",
+      "results/k4_undertermination_demo_corrected.json"
+    ],
+    "promotion": "blocked",
+    "status": "included_as_artifacts"
+  },
   "created_utc": "2026-12-05T00:00:00Z",
-  "new_experiments_run": false,
-  "pipeline_status": "LOCKED",
   "files": [
     "COMMUNITY_REPOS.md",
     "GUARDRAILS.md",
@@ -16,5 +28,8 @@
     "data/status_vocabulary.json",
     "tools/k4_core_harness_v59_20_3_locked.py",
     "tools/k4_reading_geometries_v59_20_3_locked.py"
-  ]
+  ],
+  "new_experiments_run": false,
+  "pipeline_status": "LOCKED",
+  "repo_name": "k4-negative-space-audit"
 }
